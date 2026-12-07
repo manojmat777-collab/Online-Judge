@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: judge-postgres
+    environment:
+      POSTGRES_DB: judgedb
+      POSTGRES_USER: judge
+      POSTGRES_PASSWORD: judge123
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
+  
