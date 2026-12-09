@@ -12,3 +12,8 @@ spring:
 
 server:
   port: 8080
+
+app:
+  jwt:
+    secret: RzHVS3Q2sbojDs59KOx3jjMgm2YAyKVSa7mxWEpIsGE=
+    expiration-ms: 86400000
